@@ -1,0 +1,21 @@
+[project]
+name = "meeting-agent"
+version = "0.1.0"
+description = "AI agent that schedules meetings from free-text emails via Gmail + Calendar + free Gemini LLM"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    # Google APIs (Gmail + Calendar)
+    "google-api-python-client>=2.130.0",
+    "google-auth-oauthlib>=1.2.0",
+    "google-auth-httplib2>=0.2.0",
+    # Free LLM (Gemini) + structured output
+    "google-genai>=1.0.0",
+    "pydantic>=2.7.0",
+    # Config
+    "python-dotenv>=1.0.1",
+]
+
+[tool.uv]
+# Single-file script project — not an installable package.
+package = false
